@@ -6,7 +6,7 @@
 
 ### 🚀 Sobre mí
 - 🛡️ Enfocado en el hacking ético, auditoría de sistemas y seguridad en redes.
-- 🧪 Practicante activo de resolución de máquinas y laboratorios en **Hack The Box**.
+- 🧪 Practicante activo de resolución de máquinas y laboratorios en **Hack The Box** y **Dockerlabs**
 - 🐧 Apasionado por el ecosistema **Linux** y la automatización mediante terminal.
 - 🛠️ Experiencia en diagnóstico, mantenimiento y soporte físico de hardware.
 
